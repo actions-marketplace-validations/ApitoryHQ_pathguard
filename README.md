@@ -1,5 +1,7 @@
 # PathGuard — agent guardrails for pull requests
 
+**Free on the [GitHub Marketplace](https://github.com/marketplace/actions/pathguard-by-apitory)** — by [Apitory](https://apitory.com).
+
 Your AI coding agent can quietly rewrite the very files meant to constrain it — CI workflows, guardrail rules, CODEOWNERS.
 
 PathGuard is a free GitHub Action that stops confirmed AI coding agents
@@ -112,8 +114,10 @@ a rename.
 ## Pairing with Agent Janitor
 
 PathGuard is the free companion gate to
-[Agent Janitor](https://apitory.com/apps/agentjanitor), Apitory's paid
-bot-and-agent activity ledger. Janitor inventories every bot author in
+[Agent Janitor](https://apitory.com/apps/agentjanitor), Apitory's
+bot-and-agent activity ledger ($49/mo Founding pricing, locked while you
+stay, with a 30-day free trial and no card up front; free during early
+access while it is in Marketplace review). Janitor inventories every bot author in
 the repository and records what became of their pull requests over time;
 PathGuard adds the merge-time block in repositories where that is wanted.
 
